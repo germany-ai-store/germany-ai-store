@@ -1,7 +1,7 @@
 {
  "app": "GERMANY_AI",
  "version": 4,
- "updatedAt": "2026-11-28T16:11:19.730Z",
+ "updatedAt": "2026-11-28T16:20:10.182Z",
  "settings": {
   "pinHash": "a24bcb447c48da3b54555deecc81db89bb7ccf86a7765f0ea3dcd4a1c02132bb",
   "pinSalt": "436ff09be75b3a24",
@@ -683,7 +683,8 @@
    "id": "P1794078105995",
    "name": "(Tặng Khăn) Túi xách nữ khoá hoa xách tay, đeo chéo hoạ",
    "cat": "Túi",
-   "price": 119998,
+   "type": "",
+   "price": 169999,
    "img": "images/P1794078105995-1794078109482.jpg",
    "link": "https://vt.tiktok.com/ZS9fFbYyruCrg-6ghXB/"
   },
