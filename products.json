@@ -1,7 +1,7 @@
 {
  "app": "GERMANY_AI",
  "version": 4,
- "updatedAt": "2026-11-28T06:33:23.194Z",
+ "updatedAt": "2026-11-28T16:11:19.730Z",
  "settings": {
   "pinHash": "a24bcb447c48da3b54555deecc81db89bb7ccf86a7765f0ea3dcd4a1c02132bb",
   "pinSalt": "436ff09be75b3a24",
@@ -223,15 +223,6 @@
    "price": 69000,
    "img": "images/P1794585995503-1794585998873.jpg",
    "link": "https://vt.tiktok.com/ZS9fXs1NKcGoj-M0zi6/"
-  },
-  {
-   "id": "P1794311417204",
-   "name": "ÁO KHOÁC PILOT TRẦN BÔNG 3 LỚP 726",
-   "cat": "Thời Trang Nam",
-   "price": 1850000,
-   "img": "images/P1794311417204-1794311420080.jpg",
-   "link": "https://vt.tiktok.com/ZS9fDV64RgCAH-5PxMc/",
-   "type": "Áo khoác"
   },
   {
    "id": "P1794829108252",
