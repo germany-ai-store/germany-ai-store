@@ -25,6 +25,7 @@
         .sec-num { color:#A8832E; font-weight:700; font-size:12px; letter-spacing:.2em; margin-bottom:6px; }
         .sec-title { color:#7A5714; font-weight:800; font-size:16px; line-height:1.4; margin-bottom:10px; }
         .slogan { text-align:center; color:#7A5714; font-weight:800; font-size:12.5px; letter-spacing:.14em; line-height:1.8; padding:8px 10px 0; }
+        .buy-btn { display:flex; align-items:center; justify-content:center; gap:6px; margin-top:8px; padding:9px 8px; border-radius:10px; background:linear-gradient(100deg,#4a0e17 0%,#7b1d1d 45%,#b8862b 100%); color:#fdf3d8; font-size:13px; font-weight:800; }
         .chip.sub { padding:6px 14px; font-size:12px; }
         .cat-tile { display:flex; align-items:center; gap:10px; background:#ffffff; border:1px solid #E5E7EB; border-radius:12px; padding:11px 12px; font-size:13px; font-weight:600; color:#18181B; text-align:left; }
         .cat-tile:active { background:#FBF6E8; }
@@ -36,7 +37,7 @@
         .ico { width:1em; height:1em; display:inline-block; vertical-align:-0.125em; flex-shrink:0; }
     </style>
 </head>
-<body class="min-h-screen pb-28">
+<body class="min-h-screen pb-10">
 
     <!-- ===================== KHU KHÁCH: 3 TAB ===================== -->
     <div id="shopView" class="max-w-md mx-auto p-3 space-y-3">
@@ -51,33 +52,8 @@
             </div>
         </div>
 
-        <!-- ========== TAB 1: TRANG CHỦ ========== -->
-        <div id="tabHome" class="space-y-4">
-            <div>
-                <p class="slogan">CẦU NỐI MUA SẮM UY TÍN &amp; MINH BẠCH</p>
-                <div style="width:36px;height:2px;background:#C9A961;margin:10px auto 0;"></div>
-            </div>
-
-            <div class="sec-card">
-                <h3 class="sec-title">Hợp tác gợi ý nguồn hàng uy tín — Kết nối trực tiếp gian hàng gốc</h3>
-                <p class="sec-body"><span class="brand">GERMANY AI PREMIUM HUB</span> là hệ sinh thái mua sắm do chúng tôi tuyển chọn, hợp tác giới thiệu sản phẩm cùng Shopee, TikTok Shop và các nhãn hàng, đơn vị cung ứng uy tín. Chúng tôi <span class="kw">không bán hàng trực tiếp</span> và <span class="kw">không thu bất kỳ phí trung gian nào</span> — khi lựa chọn tại đây, bạn được dẫn thẳng tới gian hàng gốc để tự do mua sắm và hưởng đầy đủ các chính sách bảo vệ người tiêu dùng như <span class="kw">đồng kiểm, bảo hành, đổi trả</span> theo đúng quy định minh bạch của sàn và shop.</p>
-                <p class="sec-body" style="margin-top:12px;">Giữa thị trường đa dạng hiện nay, có rất nhiều sản phẩm giống nhau về kiểu dáng, mẫu mã, nhưng chất lượng thực tế của mỗi gian hàng lại có thể khác nhau. Chỉ nhìn bằng mắt thường, rất khó để phân biệt đâu là lựa chọn xứng đáng. Vì vậy, <span class="brand">GERMANY AI PREMIUM HUB</span> đóng vai trò như một cầu nối, giúp bạn tiết kiệm thời gian tìm kiếm bằng cách giới thiệu sản phẩm uy tín, được sàng lọc kỹ lưỡng theo nhu cầu thực tế và xu hướng tiêu dùng mới nhất — giúp bạn dễ dàng <span class="kw">chọn đúng món đồ chất lượng với mức giá hợp lý</span> ngay từ lần chạm đầu tiên.</p>
-            </div>
-
-            <div class="sec-card">
-                <h3 class="sec-title">Tìm sản phẩm thật dễ</h3>
-                <p class="sec-body" style="margin-bottom:12px;">Bấm vào danh mục bạn quan tâm để xem ngay:</p>
-                <div id="homeCats" class="grid grid-cols-2 gap-2"></div>
-            </div>
-
-            <button onclick="shareSite()" class="share-btn">
-                <svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
-                Chia sẻ GERMANY AI cho bạn bè
-            </button>
-        </div>
-
         <!-- ========== TAB 2: PREMIUM HUB (SẢN PHẨM) ========== -->
-        <div id="tabShop" class="hidden space-y-3">
+        <div id="tabShop" class="space-y-3">
             <!-- Tìm kiếm -->
             <div class="relative">
                 <svg class="ico absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
@@ -108,52 +84,6 @@
             <div id="storeMore" class="hidden" style="text-align:center;color:#9ca3af;font-size:12px;padding:14px 0;">Đang tải thêm sản phẩm…</div>
         </div>
 
-        <!-- ========== TAB 3: CỘNG ĐỒNG ========== -->
-        <div id="tabCommunity" class="hidden space-y-3">
-            <div class="sec-card">
-                <h3 class="sec-title" style="letter-spacing:.04em;">CHIA SẺ TRẢI NGHIỆM — LAN TỎA YÊU THƯƠNG</h3>
-                <p class="sec-body">Mỗi <span class="kw">góc nhìn thực tế</span> của bạn đều là một <span class="kw">thông tin tham khảo quý giá</span> cho cộng đồng mua sắm. Nếu bạn đã trải nghiệm sản phẩm được gợi ý từ <span class="brand">GERMANY AI PREMIUM HUB</span>, đừng ngần ngại <span class="kw">chia sẻ lại cảm nhận chân thực</span> (kèm hình ảnh thực tế nếu có) để những người đến sau có thêm góc nhìn đa chiều trước khi lựa chọn. Cùng nhau chia sẻ kinh nghiệm thực tế để việc mua sắm của mỗi người trở nên dễ dàng và trọn vẹn hơn!</p>
-            </div>
-
-            <div class="sec-card">
-                <textarea id="fbText" rows="5" placeholder="Viết cảm nhận &amp; đánh giá trải nghiệm thực tế của bạn…" class="w-full bg-white border border-gray-200 rounded-xl p-3 text-sm text-gray-900 focus:outline-none focus:border-amber-400" style="resize:none;"></textarea>
-                <button onclick="sendFeedback()" class="w-full mt-3 text-white font-black text-sm py-3 rounded-xl shadow" style="background:#0068FF;color:#ffffff;">Gửi qua Zalo</button>
-                <p class="text-center text-gray-500 mt-2" style="font-size:12px;line-height:1.5;">Hệ thống sẽ tự động sao chép nội dung và mở Zalo của Admin. Bạn dán vào khung chat và gửi kèm ảnh chụp nhé.</p>
-                <p id="fbDone" class="hidden text-center font-bold mt-2" style="color:#0f7a4a;font-size:13px;line-height:1.5;">✓ Đã chuyển sang Zalo. Cảm ơn bạn đã lan tỏa yêu thương cùng cộng đồng GERMANY AI.</p>
-            </div>
-
-            <div class="sec-card text-center" style="background:#FBF6E8;border:1px solid #C9A961;">
-                <p class="font-black" style="color:#7A5714;font-size:14px;">Admin GERMANY AI — Zalo: <span id="zaloDisplay">0968 994 164</span></p>
-                <p class="mt-1" style="color:#3F3F46;font-size:12px;line-height:1.5;">Admin không bao giờ yêu cầu bạn chuyển tiền, đưa mật khẩu hay mã OTP.</p>
-                <div id="zaloQrBox" class="hidden mt-3">
-                    <img id="zaloQr" alt="Mã QR Zalo của Admin" style="width:160px;height:160px;object-fit:contain;margin:0 auto;display:block;border-radius:12px;" onerror="document.getElementById('zaloQrBox').classList.add('hidden')" onload="document.getElementById('zaloQrBox').classList.remove('hidden')">
-                    <p class="mt-1" style="color:#3F3F46;font-size:12px;">Hoặc quét mã QR để kết bạn Zalo</p>
-                </div>
-            </div>
-
-            <button onclick="shareSite()" class="share-btn">
-                <svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px;"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
-                Chia sẻ GERMANY AI cho bạn bè
-            </button>
-        </div>
-    </div>
-
-    <!-- Thanh 3 tab dưới đáy -->
-    <div id="navBar" class="fixed bottom-0 left-0 right-0 mx-auto z-50" style="max-width:448px;background:linear-gradient(180deg,#5a1d24 0%,#4a161c 100%);border-top:1px solid rgba(233,185,73,.45);">
-        <div class="flex justify-around items-center" style="height:62px;">
-            <button onclick="showTab(1)" id="nav1" class="nav-btn active flex flex-col items-center justify-center w-full h-full text-xs">
-                <svg class="w-5 h-5 mb-1" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
-                <span>Trang chủ</span>
-            </button>
-            <button onclick="showTab(2)" id="nav2" class="nav-btn flex flex-col items-center justify-center w-full h-full text-xs">
-                <svg class="w-5 h-5 mb-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a4 4 0 00-4 4v1H5a1 1 0 00-.994.89l-1 9A1 1 0 004 18h12a1 1 0 00.994-1.11l-1-9A1 1 0 0015 7h-1V6a4 4 0 00-4-4zm2 5V6a2 2 0 10-4 0v1h4zm-6 3a1 1 0 112 0 1 1 0 01-2 0zm7-1a1 1 0 100 2 1 1 0 000-2z" clip-rule="evenodd"></path></svg>
-                <span>Premium Hub</span>
-            </button>
-            <button onclick="showTab(3)" id="nav3" class="nav-btn flex flex-col items-center justify-center w-full h-full text-xs">
-                <svg class="w-5 h-5 mb-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.433 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"></path></svg>
-                <span>Cộng đồng</span>
-            </button>
-        </div>
     </div>
 
     <!-- ===================== GÓC QUẢN TRỊ ===================== -->
@@ -205,16 +135,6 @@
             </div>
             <input type="file" id="importFile" accept=".json,application/json" class="hidden" onchange="importBackup(event)">
             <p class="text-[11px] text-gray-500">Dữ liệu tự lưu trong máy này. Muốn khách thấy sản phẩm khi đưa web lên mạng: bấm "Xuất File Sao Lưu", để file <b>products.json</b> cùng thư mục với index.html trên hosting.</p>
-        </div>
-
-        <!-- Liên hệ Zalo -->
-        <div class="bg-white rounded-2xl p-4 border-2 border-sky-300 shadow-sm space-y-2">
-            <h3 class="font-black text-xs text-sky-800 uppercase">Liên hệ Zalo (hiện ở tab Cộng đồng)</h3>
-            <div class="flex items-center" style="gap:8px;">
-                <input type="text" inputmode="numeric" id="zaloInput" placeholder="Số Zalo, ví dụ 0968994164" class="flex-1 border border-gray-300 rounded-lg p-2.5 bg-white text-gray-900 text-xs">
-                <button onclick="saveZalo()" class="bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs rounded-lg px-4 py-2.5">Lưu số</button>
-            </div>
-            <p class="text-[11px] text-gray-500">Số này công khai trên web và dùng cho nút "Gửi qua Zalo". Muốn hiện mã QR, Cụ chụp mã QR Zalo của mình, đặt tên <b>zalo-qr.png</b> và tải lên GitHub cùng thư mục với index.html. Chưa có file thì không hiện QR.</p>
         </div>
 
         <!-- Sắp xếp danh mục -->
@@ -301,7 +221,7 @@
             </div>
             <datalist id="pfTypeList"></datalist>
             <div class="grid grid-cols-2 gap-2">
-                <input type="text" inputmode="numeric" id="pfPrice" oninput="formatPriceInput(this)" placeholder="Giá bán, ví dụ 157.170" class="border border-gray-300 rounded-lg p-2.5 bg-white text-gray-900">
+                <input type="text" inputmode="numeric" id="pfPrice" oninput="formatPriceInput(this)" placeholder="Giá (không bắt buộc, khách không thấy)" class="border border-gray-300 rounded-lg p-2.5 bg-white text-gray-900">
                 <input type="text" inputmode="numeric" id="pfPos" placeholder="Vị trí số (để trống = tự xếp)" class="border border-gray-300 rounded-lg p-2.5 bg-white text-gray-900">
             </div>
             <div class="space-y-1">
@@ -333,8 +253,6 @@
         const DEFAULT_PIN_SALT = "germanyai-hub-2026";
         const DEFAULT_PIN_HASH = "e0a14d0e5094502b4a18ac7e9f0a39e0b564be4e5f361def2f188615eb702ff3";
         const DEFAULT_ZALO = "0968994164";
-        // Tab mở đầu khi khách vào web: 1 = Trang chủ, 2 = Premium Hub, 3 = Cộng đồng
-        const DEFAULT_TAB = 1;
         let settings = { pinHash: DEFAULT_PIN_HASH, pinSalt: DEFAULT_PIN_SALT, catOrder: [], groupAll: false, zalo: DEFAULT_ZALO };
         function normalizeSettings(o) {
             let r = Object.assign({ pinHash: "", pinSalt: "", catOrder: [], groupAll: false, zalo: DEFAULT_ZALO }, o || {});
@@ -410,8 +328,6 @@
             renderStore();
             renderAdminProducts();
             renderCatAdmin();
-            renderCommunity();
-            showTab(DEFAULT_TAB);
             fillGHFields();
             if (priceFixed && isAdminDevice) { saveProducts(); schedulePush(); }
         };
@@ -435,7 +351,6 @@
                 sel.innerHTML = opts;
                 if (cur) sel.value = cur;
             });
-            renderHomeCats();
         }
 
         // ===== CỬA HÀNG =====
@@ -496,7 +411,7 @@
                     </div>
                     <div class="p-2.5 space-y-1">
                         <p class="pname">${esc(p.name)}</p>
-                        <p class="pprice">${money(p.price)}</p>
+                        <div class="buy-btn">Xem giá ưu đãi <svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px;"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></div>
                     </div>
                 </div>`).join("");
             rewatch(storeObserver, 'storeMore');
@@ -505,21 +420,6 @@
         function setStoreCat(c) { storeCat = c; storeType = "all"; storeLimit = 40; renderStore(); }
         function setStoreType(i) { storeType = storeTypeList[i] || "all"; storeLimit = 40; renderStore(); }
         function showMoreStore() { storeLimit += 40; renderStore(); }
-
-        // Từ Trang chủ bấm danh mục: nhảy sang tab Premium Hub đã chọn sẵn danh mục
-        function goToCategory(c) {
-            storeCat = c; storeType = "all"; storeLimit = 40;
-            document.getElementById('storeSearch').value = "";
-            showTab(2);
-        }
-
-        function renderHomeCats() {
-            let box = document.getElementById('homeCats');
-            if (!box) return;
-            box.innerHTML = getCatOrder().map(c =>
-                `<button class="cat-tile" onclick="goToCategory('${esc(c)}')"><span style="font-size:19px;line-height:1;">${EMOJI[c] || ''}</span><span>${esc(c)}</span></button>`
-            ).join("");
-        }
 
         // Tự tải thêm khi cuộn gần cuối (khách và admin không phải bấm "Xem thêm")
         function rewatch(obs, id) {
@@ -619,71 +519,7 @@
         }
 
         // ===== 3 TAB + TAB CỘNG ĐỒNG (ZALO) =====
-        function showTab(n) {
-            let ids = ['tabHome', 'tabShop', 'tabCommunity'];
-            for (let i = 1; i <= 3; i++) {
-                document.getElementById(ids[i - 1]).classList.toggle('hidden', i !== n);
-                document.getElementById('nav' + i).classList.toggle('active', i === n);
-            }
-            if (n === 2) renderStore();
-            window.scrollTo(0, 0);
-        }
-
-        function zaloDigits() { return String(settings.zalo || DEFAULT_ZALO).replace(/\D/g, ""); }
-        function zaloPretty() {
-            let d = zaloDigits();
-            return d.length === 10 ? d.slice(0, 4) + " " + d.slice(4, 7) + " " + d.slice(7) : d;
-        }
-
-        function renderCommunity() {
-            let el = document.getElementById('zaloDisplay');
-            if (el) el.innerText = zaloPretty();
-            let inp = document.getElementById('zaloInput');
-            if (inp && !inp.value) inp.value = zaloDigits();
-            let qr = document.getElementById('zaloQr');
-            if (qr && !qr.getAttribute('src')) qr.src = "zalo-qr.png";
-        }
-
-        function saveZalo() {
-            let d = String(document.getElementById('zaloInput').value || "").replace(/\D/g, "");
-            if (d.length < 9 || d.length > 11) return alert("Số Zalo chưa đúng. Hãy nhập 9 đến 11 chữ số.");
-            settings.zalo = d;
-            saveSettings();
-            renderCommunity();
-            schedulePush();
-            alert("Đã lưu số Zalo.");
-        }
-
-        // Chia sẻ link trang web: mở khung chia sẻ của điện thoại (Zalo, Messenger, Facebook...), không có thì sao chép link
-        async function shareSite() {
-            let url = location.origin + location.pathname;
-            let data = { title: "GERMANY AI PREMIUM HUB", text: "GERMANY AI PREMIUM HUB - trang tuyển chọn sản phẩm Shopee, TikTok Shop. Bạn xem thử nhé!", url: url };
-            if (navigator.share) {
-                try { await navigator.share(data); return; }
-                catch (e) { if (e && e.name === "AbortError") return; }
-            }
-            let ok = false;
-            try { if (navigator.clipboard && navigator.clipboard.writeText) { await navigator.clipboard.writeText(url); ok = true; } } catch (e) {}
-            if (!ok) {
-                try {
-                    let ta = document.createElement('textarea');
-                    ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
-                    document.body.appendChild(ta); ta.select(); ok = document.execCommand('copy'); document.body.removeChild(ta);
-                } catch (e) {}
-            }
-            alert(ok ? "Đã sao chép link GERMANY AI. Bạn dán gửi cho bạn bè qua Zalo, Messenger nhé!" : "Link web: " + url);
-        }
-
-        // Khách viết chia sẻ -> tự sao chép nội dung và mở Zalo của Admin để dán và gửi kèm ảnh
-        function sendFeedback() {
-            let ta = document.getElementById('fbText');
-            let text = ta.value.trim();
-            if (!text) return alert("Bạn hãy viết vài dòng chia sẻ trước nhé.");
-            try { ta.select(); ta.setSelectionRange(0, 99999); document.execCommand('copy'); } catch (e) {}
-            try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text); } catch (e) {}
-            window.open("https://zalo.me/" + zaloDigits(), "_blank");
-            document.getElementById('fbDone').classList.remove('hidden');
-        }
+        function showTab(n) { renderStore(); window.scrollTo(0, 0); }
 
         // ===== SẮP XẾP DANH MỤC =====
         function renderCatAdmin() {
@@ -714,7 +550,6 @@
         function showAdmin(on) {
             document.getElementById('adminView').classList.toggle('hidden', !on);
             document.getElementById('shopView').classList.toggle('hidden', on);
-            document.getElementById('navBar').classList.toggle('hidden', on);
             if (on) { renderCatAdmin(); showAdminTab('hub'); } else renderStore();
             window.scrollTo(0, 0);
         }
@@ -799,7 +634,6 @@
             let img = pendingImageData || document.getElementById('pfImgUrl').value.trim();
 
             if (!name) return alert("Nhập tên sản phẩm!");
-            if (!price) return alert("Nhập giá bán!");
             if (!/^https?:\/\//i.test(link)) return alert("Dán link sản phẩm bắt đầu bằng http:// hoặc https://");
 
             let data = { id: id || ("P" + Date.now()), name: name, cat: document.getElementById('pfCat').value, type: type, price: price, img: img, link: link };
@@ -1053,7 +887,7 @@
                         <div class="flex-1 min-w-0">
                             <p class="text-xs font-bold text-gray-900" style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;">${esc(p.name)}</p>
                             <p class="text-[10px] text-gray-500 truncate">${esc(p.cat)}${p.type ? " • " + esc(p.type) : ""}</p>
-                            <p class="text-xs font-black text-red-600">${money(p.price)}</p>
+                            <p class="text-xs font-black text-red-600">${p.price ? money(p.price) : ""}</p>
                         </div>
                     </div>
                     <div class="flex flex-col" style="gap:4px;flex-shrink:0;">
@@ -1217,8 +1051,6 @@
             fillCatSelect();
             renderAdminProducts();
             renderCatAdmin();
-            document.getElementById('zaloInput').value = "";
-            renderCommunity();
             alert("Đã tải " + products.length + " sản phẩm từ web về.");
         }
 
