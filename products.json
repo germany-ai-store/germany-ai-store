@@ -1,7 +1,7 @@
 {
  "app": "GERMANY_AI",
  "version": 4,
- "updatedAt": "2026-11-29T17:02:42.819Z",
+ "updatedAt": "2026-12-02T16:01:56.527Z",
  "settings": {
   "pinHash": "a24bcb447c48da3b54555deecc81db89bb7ccf86a7765f0ea3dcd4a1c02132bb",
   "pinSalt": "436ff09be75b3a24",
@@ -2123,6 +2123,24 @@
    "price": 0,
    "img": "images/P1795914364621-1795914367664.jpg",
    "link": "https://vt.tiktok.com/ZS9Pvcayf8XKv-CNdEb/"
+  },
+  {
+   "id": "P1796085449700",
+   "name": "Áo Thun Cực Chất Nghề Shipper",
+   "cat": "Thời Trang Nam",
+   "type": "Áo thun",
+   "price": 0,
+   "img": "images/P1796085449700-1796223997903.jpg",
+   "link": "https://vt.tiktok.com/ZS95J4oWF3jxd-zxxWO/"
+  },
+  {
+   "id": "P1796223994873",
+   "name": "Bộ Sưu Tập Áo Khoác Bomber Nam MK CLEVER Chất Gió Và Gấm",
+   "cat": "Thời Trang Nam",
+   "type": "Áo khoác",
+   "price": 0,
+   "img": "images/P1796223994873-1796227313030.jpg",
+   "link": "https://vt.tiktok.com/ZS95FsvUmg27b-sYisZ/"
   },
   {
    "id": "P1795538727523",
