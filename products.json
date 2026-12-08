@@ -1,7 +1,7 @@
 {
  "app": "GERMANY_AI",
  "version": 4,
- "updatedAt": "2026-12-02T19:11:58.052Z",
+ "updatedAt": "2026-12-08T16:54:34.411Z",
  "settings": {
   "pinHash": "a24bcb447c48da3b54555deecc81db89bb7ccf86a7765f0ea3dcd4a1c02132bb",
   "pinSalt": "436ff09be75b3a24",
@@ -705,6 +705,15 @@
    "price": 93750,
    "img": "images/P1795336286225-1795336289148.jpg",
    "link": "https://vt.tiktok.com/ZS9PS6fW9dPvX-2m4CL/"
+  },
+  {
+   "id": "P1796594713622",
+   "name": "mẫu 5 tranh thư pháp , chất liệu nhựa fomax đã có băng keo 2 mặt",
+   "cat": "Tranh ảnh",
+   "type": "",
+   "price": 0,
+   "img": "images/P1796594713622-1796748850062.jpg",
+   "link": "https://vt.tiktok.com/ZS95mGV9HHue7-maeih/"
   },
   {
    "id": "P1794399779820",
@@ -1623,6 +1632,15 @@
    "type": "Giày dép nam"
   },
   {
+   "id": "P1796685763288",
+   "name": "Sneaker Nam Nữ D’Vinci Thoáng Khí Full Size, Full Màu Thời Trang",
+   "cat": "Giày dép",
+   "type": "",
+   "price": 0,
+   "img": "images/P1796685763288-1796748854822.jpg",
+   "link": "https://vt.tiktok.com/ZS95QPACWXXK6-3L6Ei/"
+  },
+  {
    "id": "P1794396559446",
    "name": "Kệ gia vị 2 tầng, 3 tầng có chỗ cài dao, để thớt thông minh",
    "cat": "Gia Dụng",
@@ -1870,6 +1888,42 @@
    "price": 0,
    "img": "images/P1796238627953-1796238630869.jpg",
    "link": "https://vt.tiktok.com/ZS95Yu6gtDv6x-FGYJp/"
+  },
+  {
+   "id": "P1796238824791",
+   "name": "SƯỜN NON THANH CHAY / GÂN ĐẬU NÀNH/ CHAY TÂM PHÁT, Th",
+   "cat": "Bách hóa",
+   "type": "Đồ chay",
+   "price": 0,
+   "img": "images/P1796238824791-1796748858266.jpg",
+   "link": "https://vt.tiktok.com/ZS95YupW43DBS-jHWln/"
+  },
+  {
+   "id": "P1796274631220",
+   "name": "Áo Mưa Bộ 2 Lớp EVA Hàng Xuất Khẩu , Form Gọn Đi Xe Máy",
+   "cat": "Bách hóa",
+   "type": "Áo mưa",
+   "price": 0,
+   "img": "images/P1796274631220-1796748861471.jpg",
+   "link": "https://vt.tiktok.com/ZS95jAg9dtXyy-nsEE9/"
+  },
+  {
+   "id": "P1796316154770",
+   "name": "Tất Sợi Tre Dày Khử Mùi Vớ Cao Cấp Chống Hôi Size 35-42 Thiết",
+   "cat": "Bách hóa",
+   "type": "Tất",
+   "price": 0,
+   "img": "images/P1796316154770-1796748864510.jpg",
+   "link": "https://vt.tiktok.com/ZS95Ma7htogrw-gYZnu/"
+  },
+  {
+   "id": "P1796317238100",
+   "name": "Đèn đội đầu hiện đại, chiếu xa ới 100m, ánh sáng mạnh, chống nước",
+   "cat": "Bách hóa",
+   "type": "Đèn pin",
+   "price": 0,
+   "img": "images/P1796317238100-1796748867419.jpg",
+   "link": "https://vt.tiktok.com/ZS95MHwa4h4aC-2eZWb/"
   },
   {
    "id": "P1793658602821",
@@ -2177,6 +2231,15 @@
    "price": 0,
    "img": "images/P1796228296930-1796234214776.jpg",
    "link": "https://vt.tiktok.com/ZS95FEotkNbWg-jIOqV/"
+  },
+  {
+   "id": "P1796399997730",
+   "name": "Chả Chay Các Loại Tiệt Trùng Ăn Liền - Chay Mặn Đều Dùng Được",
+   "cat": "Thời Trang Nam",
+   "type": "Đồ chay",
+   "price": 0,
+   "img": "images/P1796399997730-1796748870695.jpg",
+   "link": "https://vt.tiktok.com/ZS95Bt53FDXgT-jGqKb/"
   },
   {
    "id": "P1795538727523",
