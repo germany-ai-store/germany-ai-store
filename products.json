@@ -1,7 +1,7 @@
 {
  "app": "GERMANY_AI",
  "version": 4,
- "updatedAt": "2026-12-24T12:47:28.351Z",
+ "updatedAt": "2026-12-24T12:55:24.512Z",
  "settings": {
   "pinHash": "a24bcb447c48da3b54555deecc81db89bb7ccf86a7765f0ea3dcd4a1c02132bb",
   "pinSalt": "436ff09be75b3a24",
@@ -22,10 +22,10 @@
    "id": "P1793569272557",
    "name": "Áo Bomber Dạ kéo 2 lớp CATIMA Unixex Hotrend 2025 AV 51",
    "cat": "Thời Trang Nam",
+   "type": "Áo khoác",
    "price": 395999,
-   "img": "images/P1793569272557-1793569275813.jpg",
-   "link": "https://vt.tiktok.com/ZS9yqQyb4F4fD-2SoLK/",
-   "type": "Áo khoác"
+   "img": "https://vt.tiktok.com/ZS9aTvA6kVDtW-GzcOu/",
+   "link": "https://vt.tiktok.com/ZS9yqQyb4F4fD-2SoLK/"
   },
   {
    "id": "P1794804863451",
